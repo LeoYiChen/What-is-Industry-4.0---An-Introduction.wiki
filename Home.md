@@ -1,6 +1,6 @@
 ![](https://github.com/LeoYiChen/Industry4.0-An-Introduction/blob/master/i401.jpg)
 ![](https://github.com/LeoYiChen/Industry4.0-An-Introduction/blob/master/i402.jpg)
 
-[PDF](https://github.com/LeoYiChen/Industry4.0-An-Introduction/blob/master/introduction%20to%20i4-2019-01-30.pdf)
+[PDF](https://github.com/LeoYiChen/Industry4.0-An-Introduction/blob/mini-lecture/01-introduction%20to%20i4-2019-01-30.pdf)
 
 
