@@ -24,4 +24,4 @@
 ***
 
 
-
+[PDF](https://github.com/LeoYiChen/What-is-Industry-4.0---An-Introduction/blob/master/01-introduction%20to%20i4-20200606.pdf)
